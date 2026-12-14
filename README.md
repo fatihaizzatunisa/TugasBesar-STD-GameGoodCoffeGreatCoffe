@@ -38,8 +38,10 @@ Program dibangun secara modular menggunakan konsep *Abstract Data Type* (ADT) da
 
 ---
 
-## Cara Menjalankan Program
-1. Buka proyek menggunakan C++ (seperti **Code::Blocks**, Dev-C++, atau VS Code dengan compiler `g++`).
-2. Pastikan ketiga file (`coffee.h`, `coffee.cpp`, dan `main.cpp`) berada dalam satu *project* atau direktori yang sama.
-3. Lakukan *compile* dan jalankan program (`g++ main.cpp coffee.cpp -o GoodCoffeeSim && ./GoodCoffeeSim`).
-4. Gunakan format tanpa spasi / garis bawah (*underscore*) saat menginput nama menu atau bahan (contoh: `Iced_Americano`, `Fresh_Milk`).
+## Cara Menjalankan Program (Code::Blocks)
+1. Buka aplikasi **Code::Blocks**.
+2. Buat *project* baru dengan memilih **File > New > Project...**, lalu pilih **Console application** > **Go** > pilih bahasa **C++** > beri nama *project* (misalnya `Tubes_GoodCoffee`) > klik **Finish**.
+3. Masukkan ketiga berkas program (`coffee.h`, `coffee.cpp`, dan `main.cpp`) ke dalam satu folder *project* tersebut, lalu tambahkan ke *project* melalui menu **Project > Add files...** (pastikan opsi *Debug* dan *Release* tercentang).
+4. Simpan seluruh berkas dengan menekan **`Ctrl + Shift + S`**.
+5. Lakukan *compile* dan jalankan program dengan menekan tombol **`F9`** (**Build and Run**).
+6. Saat memasukkan nama menu kopi, bahan baku, atau pelanggan pada *console*, gunakan garis bawah (*underscore*) sebagai pengganti spasi (contoh: `Iced_Americano`, `Fresh_Milk`).
